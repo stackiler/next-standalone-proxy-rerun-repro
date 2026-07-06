@@ -1,0 +1,11 @@
+{
+  "name": "next-standalone-proxy-rerun-repro",
+  "private": true,
+  "scripts": { "build": "next build" },
+  "dependencies": {
+    "next": "16.2.10",
+    "next-intl": "4.9.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  }
+}
